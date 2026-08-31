@@ -1,14 +1,146 @@
-<html lang="en">
+```html
+<!DOCTYPE html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biografía</title>
+
+    <title>Biografía de Maicol Ferney Carvajal</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet -->
+    <link 
+        rel="stylesheet" 
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
 </head>
+
 <body>
-    <section>
-        <h1>Maicol Carvajal</h1></section>
-        <h2>bachiller</h2>
-        <h2>técníco en operación turistica local</h2>
-    
+
+    <!-- ENCABEZADO -->
+    <img 
+    src="img/WhatsApp Image 2026-08-30 at 9.23.10 PM.jpeg" 
+    alt="Foto de Maicol Carvajal" 
+    class="foto-perfil"
+>
+
+    <h1>Maicol Ferney Carvajal Herrera</h1>
+
+    <p>Estudiante de Ingeniería Catastral y Geodesia</p>
+</header>
+
+    <!-- BIOGRAFÍA -->
+    <section id="biografia">
+
+        <h2>Sobre mí</h2>
+
+        <p>
+            Mi nombre es <strong>Ferney Carvajal Herrera</strong>.
+            Soy de Bogotá, Colombia, y nací el 23 de octubre de 2007
+            en La Mesa, Cundinamarca.
+        </p>
+
+        <p>
+            Actualmente soy estudiante de
+            <strong>Ingeniería Catastral y Geodesia</strong> en la
+            <strong>Universidad Distrital Francisco José de Caldas</strong>.
+        </p>
+
+    </section>
+
+
+    <!-- HOBBIES -->
+    <section id="hobbies">
+
+        <h2>Mis hobbies</h2>
+
+        <div class="hobbies-container">
+
+            <div class="hobby">
+                <h3>⚽ Fútbol</h3>
+                <p>
+                    Uno de mis hobbies es el fútbol, tanto disfrutar
+                    de los partidos como seguir este deporte.
+                </p>
+            </div>
+
+            <div class="hobby">
+                <h3>🎬 Películas</h3>
+                <p>
+                    También me gusta ver películas y disfrutar de
+                    diferentes historias y géneros.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DATOS PERSONALES -->
+    <section id="datos">
+
+        <h2>Datos personales</h2>
+
+        <ul>
+            <li><strong>Nombre:</strong> Maicol Ferney Carvajal Herrera</li>
+            <li><strong>Ciudad:</strong> Bogotá, Colombia</li>
+            <li><strong>Lugar de nacimiento:</strong> La Mesa, Cundinamarca</li>
+            <li><strong>Fecha de nacimiento:</strong> 23 de octubre de 2007</li>
+            <li><strong>Carrera:</strong> Ingeniería Catastral y Geodesia</li>
+            <li><strong>Universidad:</strong> Universidad Distrital Francisco José de Caldas</li>
+        </ul>
+
+    </section>
+
+
+    <!-- MAPA -->
+    <section id="ubicacion">
+
+        <h2>Mi barrio</h2>
+
+        <p>
+            Vivo en el barrio Tayrona, ubicado en la localidad de
+            Kennedy, Bogotá.
+        </p>
+
+        <div id="map"></div>
+
+    </section>
+
+
+    <!-- FOTOS -->
+    <section id="fotos">
+
+        <h2>Galería</h2>
+
+        <p>
+            Aquí se podrán agregar fotografías próximamente.
+        </p>
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>
+            © 2026 Maicol Ferney Carvajal Herrera
+        </p>
+
+    </footer>
+
+
+    <!-- Leaflet JavaScript -->
+    <script 
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- Nuestro JavaScript -->
+    <script src="script.js"></script>
+
 </body>
 </html>
+```
+
